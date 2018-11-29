@@ -23,7 +23,7 @@
 <ul>
 <li class="CodeSample">int nInteger;<br />3 - nInteger = 1; // invalid code</li>
 </ul>
-<p>The last two operators on the list are left shift and right shift. They allow <a href="https://skywell.software/">experienced software developers</a> to actually move the bits in a byte one way or the other. Therefore, if we were to have a number 64, encoded in binary, we could write it thus:</p>
+<p>The last two operators on the list are left shift and right shift. They allow <a href="https://skywell.software/" rel="dofollow">experienced software developers</a> to actually move the bits in a byte one way or the other. Therefore, if we were to have a number 64, encoded in binary, we could write it thus:</p>
 <ul>
 <li class="CodeSample">0 1 0 0 0 0 0 0</li>
 </ul>
